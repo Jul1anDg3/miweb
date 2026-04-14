@@ -1,2 +1,0 @@
-chanchito perreador
-Chancho gordofobico
